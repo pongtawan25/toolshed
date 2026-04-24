@@ -4,7 +4,7 @@ import JsonCompare from "./JsonCompare";
 export const metadata: Metadata = {
   title: "JSON Compare — Toolshed",
   description:
-    "Structural diff between two JSON documents — see added, removed, and changed paths.",
+    "Side-by-side line diff between two JSON documents — added, removed, and changed lines with copy-to-side actions.",
 };
 
 export default function JsonComparePage() {
@@ -15,7 +15,9 @@ export default function JsonComparePage() {
           JSON Compare
         </h1>
         <p className="text-base leading-7 text-zinc-600 dark:text-zinc-400">
-          Paste JSON into each side and hit Compare to see a structural diff.
+          Paste JSON into each side and hit Compare to see a line-by-line
+          diff. Use the arrow buttons to copy a hunk from one side to the
+          other.
         </p>
       </header>
       <JsonCompare />
